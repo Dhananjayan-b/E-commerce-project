@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Import Poppins + Michroma together */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Michroma&display=swap');
+
+/* Default font for body */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Michroma font */
+.font-michroma {
+  font-family: 'Michroma', sans-serif;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+@tailwind utilities;
