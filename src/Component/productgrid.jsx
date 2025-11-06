@@ -19,7 +19,7 @@ function Productgrid({ activeCategory }) {
   );
 
   return (
-    <div className=' grid sm:grid-cols-1 sm:justify-center md:grid-cols-2 lg:grid-cols-3 gap-1 xl:grid-cols-4 justify-center'>
+    <div className=' grid sm:grid-cols-1  md:grid-cols-2  lg:grid-cols-3 gap-1   xl:grid-cols-4  '>
           
               <AnimatePresence mode="wait">
         {filteredProducts.map((product) => (
