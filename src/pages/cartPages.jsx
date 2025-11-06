@@ -29,7 +29,7 @@ function Cartpages({ cart, setCart }) {
   return (
     <div className="container mx-auto pt-20 px-4">
       <div className="flex justify-center lg:justify-start md:justify-start">
-        <h1 className="text-[32px] mt-20 font-bold mb-6">Your Cart</h1>
+        <p className="text-[32px] mt-20 font-bold mb-6">Your Cart</p>
       </div>
 
       {cart.length === 0 ? (
@@ -39,8 +39,8 @@ function Cartpages({ cart, setCart }) {
             alt="Empty Cart"
             className="w-32 h-32 mb-4"
           />
-          <p className="text-black text-[20px] ml-6 font-bold">Your cart is empty.</p>
-          <p className='text-black text-[16px] ml-6'>Add some products to your cart to get started!</p>
+          <p className="text-black text-[20px] ml-6 font-bold">Your cart is empty</p>
+          <p className='text-black text-[16px] ml-6 mt-1'>Add some products to your cart to get started!</p>
 
            <Link className="justify-center ml-4 mt-4 px-4 py-2 bg-gray-500 text-white rounded hover:bg-blue-600 transition" to="/">
           Continue Shopping
@@ -99,7 +99,7 @@ function Cartpages({ cart, setCart }) {
 
           {/* Right side - Order Summary */}
           <div className="w-full lg:w-[350px] bg-gray-50 rounded-lg p-6 shadow-md h-fit">
-            <h1 className="text-lg font-bold mb-4">Order Summary</h1>
+            <p className="text-lg font-bold mb-4">Order Summary</p>
 
             {/* Subtotal */}
             <div className="flex justify-between w-full mb-2">
@@ -116,12 +116,12 @@ function Cartpages({ cart, setCart }) {
             <hr className="w-full my-3 border-gray-300" />
 
             {/* Total */}
-            <div className="flex justify-between w-full mt-2 font-bold text-lg">
+            <div className="flex justify-between w-full mt-2 mb-4 font-bold text-[16px]">
               <span>Total</span>
               <span>₹{totalAmount}</span>
             </div>
 
-            <button className="mt-6 w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600 transition">
+            <button className=" w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600 transition">
               Proceed to Checkout
             </button>
           </div>

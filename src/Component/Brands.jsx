@@ -19,9 +19,9 @@ function Brands() {
     >
       {/* Section Title */}
       <div className="my-10">
-        <h1 className="text-5xl  sm:text-5xl md:text-6xl lg:text-[112px] text-gray-400 text-center font-michroma">
+        <p className="text-5xl sm:text-bold md:text-6xl md:text-bold lg:text-[100px] lg:text-bold text-gray-400 text-center font-michroma">
           OUR TRUSTED BRANDS
-        </h1>
+        </p>
       </div>
 
       {/* Scrolling Logos */}

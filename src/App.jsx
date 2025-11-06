@@ -14,6 +14,7 @@ const App = () => {
 
   
    return (
+ 
     <BrowserRouter>
       <Navbar cartCount={cart.length} />
 
@@ -66,6 +67,7 @@ const App = () => {
         />
       </Routes>
     </BrowserRouter>
+    
   );
 }
 

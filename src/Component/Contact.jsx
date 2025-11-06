@@ -59,7 +59,7 @@ function Contact() {
             <div>
               <h2 className="text-[32px] font-medium my-4">CONTACT</h2>
               <ul className="text-[18px] space-y-2">
-                <li>Velachey, Gandhi Nagar, Chennai-600042</li>
+                <li>Velachey, Gandhi Nagar, Chennai.</li>
                 <li><a href="mailto:WM@example.com">WM@example.com</a></li>
                 <li><a href="tel:+919876543210">+91 9876543210</a></li>
               </ul>
