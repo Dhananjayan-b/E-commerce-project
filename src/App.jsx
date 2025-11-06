@@ -42,7 +42,7 @@ const App = () => {
                 
               >
                <Brands />
-                  <hr className='mb-6 container mx-auto border-t border-gray-400'/>
+                  <hr className='mb-6  container mx-auto border-t border-gray-400'/>
               </section>
 
               <section

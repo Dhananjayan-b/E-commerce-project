@@ -8,7 +8,7 @@ function Contact() {
       {/* Newsletter Subscription */}
       <div className="container mx-auto px-4 py-8 flex flex-col md:flex-row items-center md:justify-between gap-4 ">
         <div className="flex-1 text-center md:text-left">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-700">
+          <h2 className="text-1xl md:text-2xl lg:text-3xl font-bold text-gray-700">
             SUBSCRIBE TO OUR NEWSLETTER
           </h2>
         </div>

@@ -44,7 +44,7 @@ function About() {
     <div className="w-full bg-white py-6 md:py-12 lg:py-16" id="About">
       {/* Section Title */}
       <div className="my-4">
-        <h1 className="relative text-6xl md:text-8xl lg:text-[130px] text-gray-400 text-center my-4 font-michroma">
+        <h1 className="relative text-6xl md:text-8xl lg:text-[112px] text-gray-400 text-center my-4 font-michroma">
           ABOUT US
         </h1>
       </div>

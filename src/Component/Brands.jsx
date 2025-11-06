@@ -14,12 +14,12 @@ function Brands() {
   return (
     
     <div
-      className="w-full h-[400px] lg:h-[500px] overflow-hidden bg-white py-4 flex flex-col items-center"
+      className="w-full h-[400px] lg:h-[500px] overflow-hidden bg-white pt-8 flex flex-col items-center"
       id="Brands"
     >
       {/* Section Title */}
       <div className="my-10">
-        <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[130px] text-gray-400 text-center font-michroma">
+        <h1 className="text-5xl  sm:text-5xl md:text-6xl lg:text-[112px] text-gray-400 text-center font-michroma">
           OUR TRUSTED BRANDS
         </h1>
       </div>

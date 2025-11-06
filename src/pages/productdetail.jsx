@@ -16,9 +16,11 @@ function ProductDetail({ cart, setCart }) {
 
   const handleAddToCart = () => {
     if (!selectedSize) return;
+
     const existing = cart.find(
       (item) => item.id === product.id && item.selectedSize === selectedSize
     );
+    
     if (existing) {
       setCart(
         cart.map((item) =>

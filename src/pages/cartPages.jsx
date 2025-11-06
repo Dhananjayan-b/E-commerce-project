@@ -47,7 +47,7 @@ function Cartpages({ cart, setCart }) {
         </Link>
 
           </div>
-      ) : (
+                  ) : (
         <div className="flex flex-col lg:flex-row gap-8">
           {/* Left side - Cart items */}
           <ul className="flex-1">
